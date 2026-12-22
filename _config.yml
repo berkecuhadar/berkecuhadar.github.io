@@ -30,3 +30,6 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+
+# Post dates are local time, so a note written after midnight is not treated as a future one.
+timezone: Europe/Istanbul
