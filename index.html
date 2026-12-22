@@ -106,7 +106,17 @@ title: Berke Cuhadar | Jr. Software & Game Developer
     </div>
   </section>
 
-  <section class="container-fluid py-5" id="projects">
+  <section class="container-fluid py-5" id="live">
+    <h2 class="text-center mb-2" style="letter-spacing: 1px;">LIVE</h2>
+    <p class="text-center text-secondary mb-5">Things you can open and use right now.</p>
+    <div class="row g-4 justify-content-center">
+      {% for e in site.data.live %}
+      <div class="col-md-6 col-lg-4 col-xl-3">{% include live-card.html entry=e %}</div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="container-fluid py-5 border-top border-secondary border-opacity-25" id="projects">
     <h2 class="text-center mb-5" style="letter-spacing: 1px;">PROJECTS</h2>
     <div class="row g-4 justify-content-center">
       <div class="col-lg-6 col-xl-5">
@@ -213,6 +223,15 @@ title: Berke Cuhadar | Jr. Software & Game Developer
       </div>
       {% endcomment %}
 
+    </div>
+  </section>
+
+  <section class="container-fluid py-5 border-top border-secondary border-opacity-25" id="howland">
+    <h2 class="text-center mb-2" style="letter-spacing: 1px;">HOWLAND CHALLENGE</h2>
+    <p class="text-center text-secondary mb-5">Four classic games, made in order.</p>
+    {% include howland-cards.html %}
+    <div class="text-center mt-5">
+      <a href="https://howland.mythlorestudios.com/" class="btn btn-primary py-2 fw-bold" style="font-family: 'Bungee', cursive; font-size: 0.85rem;">ABOUT THE CHALLENGE</a>
     </div>
   </section>
 

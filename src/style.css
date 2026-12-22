@@ -187,3 +187,16 @@ a {
         display: none;
     }
 }
+
+.howland-number {
+    aspect-ratio: 16 / 9;
+    min-height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed var(--bs-primary);
+    border-radius: var(--bs-border-radius-lg);
+    font-family: 'Bungee', cursive;
+    font-size: 3rem;
+    color: var(--bs-secondary-color);
+}

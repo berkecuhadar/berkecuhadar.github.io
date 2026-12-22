@@ -1,0 +1,19 @@
+<div class="row g-4 justify-content-center mx-auto" style="max-width: 1300px;">
+  {% for g in site.data.howland %}
+  <div class="col-md-6 col-xl-3">
+    {% if g.url %}<a href="{{ g.url }}" class="entry-card h-100 p-3 rounded-3 bg-dark border border-secondary border-opacity-10 shadow-sm text-decoration-none">
+    {% else %}<div class="entry-card h-100 p-3 rounded-3 bg-dark border border-secondary border-opacity-10 shadow-sm opacity-50">
+    {% endif %}
+      {% if g.image %}{% include media.html image=g.image alt=g.title class="mb-3" %}
+      {% else %}<div class="howland-number mb-3">{{ g.number }}</div>
+      {% endif %}
+      <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+        <h5 class="mb-0 fs-6 fw-bold text-light">{{ g.number }}. {{ g.title }}</h5>
+        <span class="badge {% if g.url %}bg-success{% else %}bg-secondary{% endif %} flex-shrink-0">{{ g.status }}</span>
+      </div>
+      <p class="entry-summary mb-3 text-secondary small">{{ g.summary }}</p>
+      <div class="mt-auto"><span class="badge bg-warning text-dark">{{ g.genre }}</span></div>
+    {% if g.url %}</a>{% else %}</div>{% endif %}
+  </div>
+  {% endfor %}
+</div>

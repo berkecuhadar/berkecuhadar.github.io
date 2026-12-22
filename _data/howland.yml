@@ -1,0 +1,25 @@
+- number: 1
+  title: Tetrax
+  genre: Falling blocks
+  status: Playable
+  url: https://howland.mythlorestudios.com/
+  image: /src/img/howland/tetrax.png
+  summary: A neon falling block puzzle. Full rows are cleared, the speed goes up and a charge meter lets you throw away a piece.
+
+- number: 2
+  title: BrickOut
+  genre: Brick breaker
+  status: Coming soon
+  summary: Paddle, ball and bricks. The first game in the series with real collision and angles.
+
+- number: 3
+  title: Mac-Pan
+  genre: Maze chase
+  status: Coming soon
+  summary: A maze, pellets and enemies that hunt you, each in its own way.
+
+- number: 4
+  title: ZupperTurkBros
+  genre: Side-scrolling platformer
+  status: Coming soon
+  summary: Running and jumping through scrolling levels. The last and largest of the four.

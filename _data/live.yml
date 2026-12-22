@@ -1,0 +1,20 @@
+- title: Raiderz Forever
+  url: https://raiderz-forever.mythlorestudios.com/
+  image: /src/img/live/raiderz-forever.png
+  status: Web tool
+  summary: A free tool for WoW Forever players. Look up characters and guilds, see the rankings and compare two characters side by side.
+  tags: [FastAPI, React, Battle.net API]
+
+- title: Ludograph
+  url: https://ludograph.mythlorestudios.com/
+  image: /src/img/live/ludograph.png
+  status: Web tool
+  summary: A diagram editor for game design. Draw mechanics, dynamics and aesthetics, and let it check the graph.
+  tags: [Game Design, React, TypeScript]
+
+- title: Tetrax
+  url: https://howland.mythlorestudios.com/tetrax/
+  image: /src/img/howland/tetrax.png
+  status: Game
+  summary: A neon falling block puzzle with a charge meter that lets you throw away a piece. Plays in the browser.
+  tags: [Unity, C#, WebGL]
